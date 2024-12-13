@@ -18,3 +18,4 @@
 /donnees/filosofi-densite-pop-200m/Filosofi2017_carreaux_200m_met.shp filter=lfs diff=lfs merge=lfs -text
 /donnees/departement-29/buildings.dbf filter=lfs diff=lfs merge=lfs -text
 /donnees/departement-29/buildings.shp filter=lfs diff=lfs merge=lfs -text
+/donnees/geolittoral/nb_cat_naturelles_liees_a_la_mer/N_nb_cat_nat_com_lie_mer_S.dbf filter=lfs diff=lfs merge=lfs -text
