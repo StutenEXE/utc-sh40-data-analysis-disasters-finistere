@@ -7,8 +7,8 @@
 |Nom|commune_jointure_nbre_catnat|
 |Auteur(s)| Bidaux Alexandre & Valakou Quentin|
 |Format|SHP| 
-|Système de projetction|Lambert-93 (ESPG:2154)|
-|Traitements faits sur la couche|Jointure entre [Commune](#Commune) et [Nbre_arretes_catastrophes_naturelles_France_par_commune_2024](#nbre_arretes_catastrophes_naturelles_france_par_commune_2024)|
+|Système de projection|Lambert-93 (ESPG:2154)|
+|Traitements faits sur la couche| 1. Jointure [Commune](#Commune) et [nbre_arretes_catastrophes_naturelles_france_par_commune_2024](#nbre_arretes_catastrophes_naturelles_france_par_commune_2024) <br> 2. Récuprération des centroïde de dernière couche générée|
 
 ## Données de référence
 
@@ -17,18 +17,19 @@
 |Information|Valeur|
 |-|-|
 |Nom|COMMUNE|
-|Source|BDTOPO/ADMINISTRATIF (Finistère)|
-|Auteur(s)|[Géoservices](https://geoservices.ign.fr/bdtopo)|
+|Source|[BDTOPO/ADMINISTRATIF (Finistère)](https://geoservices.ign.fr/bdtopo)|
+|Auteur(s)|IGN (Institut national de l'information Géographique et Forestière)|
 |Format|SHP| 
-|Système de projetction|Lambert-93 (ESPG:2154)|
+|Système de projection|Lambert-93 (ESPG:2154)|
 
 
-### Nbre_arretes_catastrophes_naturelles_France_par_commune_2024
+### nbre_arretes_catastrophes_naturelles_france_par_commune_2024
 
 
 |Information|Valeur|
 |-|-|
-|Nom|Nbre_arretes_catastrophes_naturelles_France_par_commune_2024|
+|Nom|nbre_arretes_catastrophes_naturelles_france_par_commune_2024|
+|Source|[moodle.utc](https://moodle.utc.fr/mod/folder/view.php?id=175350)|
 |Auteur(s)|Desbonnet Johan|
 |Format|CSV| 
-|Système de projetction|Aucun|
+|Système de projection|Aucun|
