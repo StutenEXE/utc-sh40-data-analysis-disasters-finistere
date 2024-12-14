@@ -18,7 +18,7 @@
 
 |Information|Valeur|
 |-|-|
-|Nom|COMMUNE|
+|Nom|points|
 |Source|[data.gouv](https://www.data.gouv.fr/fr/datasets/carte-des-departements-2-1/)|
 |Auteur(s)|Alexandre Lexman|
 |Format|SHP| 
