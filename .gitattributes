@@ -21,3 +21,6 @@
 /donnees/geolittoral/nb_cat_naturelles_liees_a_la_mer/N_nb_cat_nat_com_lie_mer_S.dbf filter=lfs diff=lfs merge=lfs -text
 /donnees/RPG_2-2__SHP_LAMB93_R53_2023-01-01/RPG/1_DONNEES_LIVRAISON_2023/RPG_2-2__SHP_LAMB93_R53_2023-01-01/PARCELLES_GRAPHIQUES.shp filter=lfs diff=lfs merge=lfs -text
 /donnees-modifiees/batiments_dans_rayon_300m_cours_deau/batiments_dans_rayon_300m_cours_deau.dbf filter=lfs diff=lfs merge=lfs -text
+/donnees-modifiees/batiments_dans_rayon_300m_cours_deau_2km_littoral/batiments_dans_rayon_300m_cours_deau_2km_littoral.dbf filter=lfs diff=lfs merge=lfs -text
+/donnees-modifiees/batiments_dans_rayon_300m_cours_deau_2km_littoral/batiments_dans_rayon_300m_cours_deau_2km_littoral.shp filter=lfs diff=lfs merge=lfs -text
+/donnees-modifiees/batiments_dans_rayon_300m_cours_deau_2km_littoral/pts_batiments_dans_rayon_300m_cours_deau_2km_littoral.dbf filter=lfs diff=lfs merge=lfs -text
