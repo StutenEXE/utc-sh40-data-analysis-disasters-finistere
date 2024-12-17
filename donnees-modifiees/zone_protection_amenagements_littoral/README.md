@@ -8,7 +8,7 @@
 |Auteur(s)| Bidaux Alexandre & Valakou Quentin|
 |Format|SHP| 
 |Système de projection|Lambert-93 (ESPG:2154)|
-|Traitements faits sur la couche| 1. Filtre sur la couche [N_evolution_trait_cote_fr_epsg2154_S](#n_evolution_trait_cote_fr_epsg2154_s) des côtes ayant un aménagement <br> 2. Création d'une zone tampon représentant le terrain protègé par cet aménagement|
+|Traitements faits sur la couche|Filtre sur la couche [N_evolution_trait_cote_fr_epsg2154_S](#n_evolution_trait_cote_fr_epsg2154_s) des côtes ayant un aménagement|
 
 > **Remarque :** Un aménagement est une artificialisation du littoral et un aménagement n'arrête pas nécessairement le recul du trait de côte, néanmoins il le ralenti.  
 
