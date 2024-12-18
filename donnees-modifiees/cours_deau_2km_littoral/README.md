@@ -19,7 +19,7 @@
 |Information|Valeur|
 |-|-|
 |Nom|N_artificialisation_ouvrage_metropole_epsg2154_L|
-|Source|[Géolittoral](https://www.geolittoral.developpement-durable.gouv.fr/telechargement-en-ligne-donnees-geolittoral-a802.html)|
+|Source|[Géolittoral](https://www.geocatalogue.fr/geonetwork/srv/fre/catalog.search#/metadata/1cb26648-a91f-4d66-8619-80442834c5aa)|
 |Auteur(s)|[Cerema](https://www.cerema.fr/fr)|
 |Format|SHP| 
 |Système de projection|Lambert-93 (ESPG:2154)|
