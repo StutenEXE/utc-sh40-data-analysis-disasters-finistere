@@ -27,7 +27,7 @@
 |Information|Valeur|
 |-|-|
 |Nom|catnat_gaspar|
-|Source|[data.gouv](https://www.data.gouv.fr/fr/datasets/base-nationale-de-gestion-assistee-des-procedures-administratives-relatives-aux-risques-gaspar/#/information)|
+|Source|[GASPAR sur data.gouv](https://www.data.gouv.fr/fr/datasets/base-nationale-de-gestion-assistee-des-procedures-administratives-relatives-aux-risques-gaspar/#/information)|
 |Auteur(s)|Ministère de la transition écologique|
 |Format|CSV| 
 |Système de projection|Aucun|
