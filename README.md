@@ -21,6 +21,9 @@
    ├─ mcd/                     - mcd rendu en octobre 2024
    └── sh40-finistere.qgz      - projet QGIS
 ```
+## MCD 
+
+![MCD du Finistère](projet/mcd/MCDv3.1.png.png)
 
 ## Couches crées
 
@@ -38,3 +41,7 @@
 * [zone_300m_cours_deau_2km_littoral](https://gitlab.utc.fr/bidauxal/sh40-finistere/-/tree/main/donnees-modifiees/zone_300m_cours_deau_2km_littoral)
 * [zone_protection_amenagements_littoral](https://gitlab.utc.fr/bidauxal/sh40-finistere/-/tree/main/donnees-modifiees/zone_protection_amenagements_littoral)
 
+
+## Tableur XLXS des données
+
+* [Ici](projet/Modele%20fiche%20evaluation%20donnees%20SH40%20Automne%202024.xlsx)
