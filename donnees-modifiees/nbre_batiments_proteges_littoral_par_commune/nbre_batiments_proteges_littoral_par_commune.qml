@@ -1,204 +1,204 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis version="3.34.4-Prizren" simplifyMaxScale="1" readOnly="0" maxScale="0" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" simplifyDrawingTol="1" simplifyLocal="1" labelsEnabled="0" hasScaleBasedVisibilityFlag="0" minScale="100000000" simplifyAlgorithm="0" simplifyDrawingHints="0">
+<qgis version="3.34.4-Prizren" simplifyDrawingHints="0" simplifyLocal="1" maxScale="0" minScale="100000000" hasScaleBasedVisibilityFlag="0" styleCategories="AllStyleCategories" simplifyMaxScale="1" readOnly="0" symbologyReferenceScale="-1" simplifyAlgorithm="0" labelsEnabled="0" simplifyDrawingTol="1">
   <flags>
     <Identifiable>1</Identifiable>
     <Removable>1</Removable>
     <Searchable>1</Searchable>
     <Private>0</Private>
   </flags>
-  <temporal accumulate="0" mode="0" limitMode="0" enabled="0" durationField="POPULATION" fixedDuration="0" startExpression="" startField="" durationUnit="min" endExpression="" endField="">
+  <temporal accumulate="0" limitMode="0" startField="" endExpression="" durationField="POPULATION" fixedDuration="0" endField="" durationUnit="min" mode="0" startExpression="" enabled="0">
     <fixedRange>
       <start></start>
       <end></end>
     </fixedRange>
   </temporal>
-  <elevation zscale="1" symbology="Line" clamping="Terrain" showMarkerSymbolInSurfacePlots="0" binding="Centroid" type="IndividualFeatures" extrusionEnabled="0" extrusion="0" respectLayerSymbol="1" zoffset="0">
+  <elevation symbology="Line" zscale="1" showMarkerSymbolInSurfacePlots="0" binding="Centroid" respectLayerSymbol="1" zoffset="0" type="IndividualFeatures" extrusionEnabled="0" extrusion="0" clamping="Terrain">
     <data-defined-properties>
       <Option type="Map">
-        <Option type="QString" value="" name="name"/>
+        <Option type="QString" name="name" value=""/>
         <Option name="properties"/>
-        <Option type="QString" value="collection" name="type"/>
+        <Option type="QString" name="type" value="collection"/>
       </Option>
     </data-defined-properties>
     <profileLineSymbol>
-      <symbol force_rhr="0" frame_rate="10" clip_to_extent="1" type="line" alpha="1" is_animated="0" name="">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" type="line" name="" is_animated="0" frame_rate="10">
         <data_defined_properties>
           <Option type="Map">
-            <Option type="QString" value="" name="name"/>
+            <Option type="QString" name="name" value=""/>
             <Option name="properties"/>
-            <Option type="QString" value="collection" name="type"/>
+            <Option type="QString" name="type" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleLine" enabled="1" locked="0" id="{f603ace1-3419-4506-88dd-15867b0952a6}" pass="0">
+        <layer id="{f603ace1-3419-4506-88dd-15867b0952a6}" class="SimpleLine" locked="0" pass="0" enabled="1">
           <Option type="Map">
-            <Option type="QString" value="0" name="align_dash_pattern"/>
-            <Option type="QString" value="square" name="capstyle"/>
-            <Option type="QString" value="5;2" name="customdash"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
-            <Option type="QString" value="MM" name="customdash_unit"/>
-            <Option type="QString" value="0" name="dash_pattern_offset"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
-            <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
-            <Option type="QString" value="0" name="draw_inside_polygon"/>
-            <Option type="QString" value="bevel" name="joinstyle"/>
-            <Option type="QString" value="145,82,45,255" name="line_color"/>
-            <Option type="QString" value="solid" name="line_style"/>
-            <Option type="QString" value="0.6" name="line_width"/>
-            <Option type="QString" value="MM" name="line_width_unit"/>
-            <Option type="QString" value="0" name="offset"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
-            <Option type="QString" value="MM" name="offset_unit"/>
-            <Option type="QString" value="0" name="ring_filter"/>
-            <Option type="QString" value="0" name="trim_distance_end"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
-            <Option type="QString" value="MM" name="trim_distance_end_unit"/>
-            <Option type="QString" value="0" name="trim_distance_start"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
-            <Option type="QString" value="MM" name="trim_distance_start_unit"/>
-            <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
-            <Option type="QString" value="0" name="use_custom_dash"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+            <Option type="QString" name="align_dash_pattern" value="0"/>
+            <Option type="QString" name="capstyle" value="square"/>
+            <Option type="QString" name="customdash" value="5;2"/>
+            <Option type="QString" name="customdash_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="customdash_unit" value="MM"/>
+            <Option type="QString" name="dash_pattern_offset" value="0"/>
+            <Option type="QString" name="dash_pattern_offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="dash_pattern_offset_unit" value="MM"/>
+            <Option type="QString" name="draw_inside_polygon" value="0"/>
+            <Option type="QString" name="joinstyle" value="bevel"/>
+            <Option type="QString" name="line_color" value="145,82,45,255"/>
+            <Option type="QString" name="line_style" value="solid"/>
+            <Option type="QString" name="line_width" value="0.6"/>
+            <Option type="QString" name="line_width_unit" value="MM"/>
+            <Option type="QString" name="offset" value="0"/>
+            <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="offset_unit" value="MM"/>
+            <Option type="QString" name="ring_filter" value="0"/>
+            <Option type="QString" name="trim_distance_end" value="0"/>
+            <Option type="QString" name="trim_distance_end_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="trim_distance_end_unit" value="MM"/>
+            <Option type="QString" name="trim_distance_start" value="0"/>
+            <Option type="QString" name="trim_distance_start_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="trim_distance_start_unit" value="MM"/>
+            <Option type="QString" name="tweak_dash_pattern_on_corners" value="0"/>
+            <Option type="QString" name="use_custom_dash" value="0"/>
+            <Option type="QString" name="width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
-              <Option type="QString" value="" name="name"/>
+              <Option type="QString" name="name" value=""/>
               <Option name="properties"/>
-              <Option type="QString" value="collection" name="type"/>
+              <Option type="QString" name="type" value="collection"/>
             </Option>
           </data_defined_properties>
         </layer>
       </symbol>
     </profileLineSymbol>
     <profileFillSymbol>
-      <symbol force_rhr="0" frame_rate="10" clip_to_extent="1" type="fill" alpha="1" is_animated="0" name="">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" type="fill" name="" is_animated="0" frame_rate="10">
         <data_defined_properties>
           <Option type="Map">
-            <Option type="QString" value="" name="name"/>
+            <Option type="QString" name="name" value=""/>
             <Option name="properties"/>
-            <Option type="QString" value="collection" name="type"/>
+            <Option type="QString" name="type" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleFill" enabled="1" locked="0" id="{e0242d2b-7b9e-4fc9-aa36-679f32933be3}" pass="0">
+        <layer id="{e0242d2b-7b9e-4fc9-aa36-679f32933be3}" class="SimpleFill" locked="0" pass="0" enabled="1">
           <Option type="Map">
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale"/>
-            <Option type="QString" value="145,82,45,255" name="color"/>
-            <Option type="QString" value="bevel" name="joinstyle"/>
-            <Option type="QString" value="0,0" name="offset"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
-            <Option type="QString" value="MM" name="offset_unit"/>
-            <Option type="QString" value="104,59,32,255" name="outline_color"/>
-            <Option type="QString" value="solid" name="outline_style"/>
-            <Option type="QString" value="0.2" name="outline_width"/>
-            <Option type="QString" value="MM" name="outline_width_unit"/>
-            <Option type="QString" value="solid" name="style"/>
+            <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="color" value="145,82,45,255"/>
+            <Option type="QString" name="joinstyle" value="bevel"/>
+            <Option type="QString" name="offset" value="0,0"/>
+            <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="offset_unit" value="MM"/>
+            <Option type="QString" name="outline_color" value="104,59,32,255"/>
+            <Option type="QString" name="outline_style" value="solid"/>
+            <Option type="QString" name="outline_width" value="0.2"/>
+            <Option type="QString" name="outline_width_unit" value="MM"/>
+            <Option type="QString" name="style" value="solid"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
-              <Option type="QString" value="" name="name"/>
+              <Option type="QString" name="name" value=""/>
               <Option name="properties"/>
-              <Option type="QString" value="collection" name="type"/>
+              <Option type="QString" name="type" value="collection"/>
             </Option>
           </data_defined_properties>
         </layer>
       </symbol>
     </profileFillSymbol>
     <profileMarkerSymbol>
-      <symbol force_rhr="0" frame_rate="10" clip_to_extent="1" type="marker" alpha="1" is_animated="0" name="">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" type="marker" name="" is_animated="0" frame_rate="10">
         <data_defined_properties>
           <Option type="Map">
-            <Option type="QString" value="" name="name"/>
+            <Option type="QString" name="name" value=""/>
             <Option name="properties"/>
-            <Option type="QString" value="collection" name="type"/>
+            <Option type="QString" name="type" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleMarker" enabled="1" locked="0" id="{05edb1e1-4e40-4713-aa87-570d91d5e895}" pass="0">
+        <layer id="{05edb1e1-4e40-4713-aa87-570d91d5e895}" class="SimpleMarker" locked="0" pass="0" enabled="1">
           <Option type="Map">
-            <Option type="QString" value="0" name="angle"/>
-            <Option type="QString" value="square" name="cap_style"/>
-            <Option type="QString" value="145,82,45,255" name="color"/>
-            <Option type="QString" value="1" name="horizontal_anchor_point"/>
-            <Option type="QString" value="bevel" name="joinstyle"/>
-            <Option type="QString" value="diamond" name="name"/>
-            <Option type="QString" value="0,0" name="offset"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
-            <Option type="QString" value="MM" name="offset_unit"/>
-            <Option type="QString" value="104,59,32,255" name="outline_color"/>
-            <Option type="QString" value="solid" name="outline_style"/>
-            <Option type="QString" value="0.2" name="outline_width"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale"/>
-            <Option type="QString" value="MM" name="outline_width_unit"/>
-            <Option type="QString" value="diameter" name="scale_method"/>
-            <Option type="QString" value="3" name="size"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="size_map_unit_scale"/>
-            <Option type="QString" value="MM" name="size_unit"/>
-            <Option type="QString" value="1" name="vertical_anchor_point"/>
+            <Option type="QString" name="angle" value="0"/>
+            <Option type="QString" name="cap_style" value="square"/>
+            <Option type="QString" name="color" value="145,82,45,255"/>
+            <Option type="QString" name="horizontal_anchor_point" value="1"/>
+            <Option type="QString" name="joinstyle" value="bevel"/>
+            <Option type="QString" name="name" value="diamond"/>
+            <Option type="QString" name="offset" value="0,0"/>
+            <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="offset_unit" value="MM"/>
+            <Option type="QString" name="outline_color" value="104,59,32,255"/>
+            <Option type="QString" name="outline_style" value="solid"/>
+            <Option type="QString" name="outline_width" value="0.2"/>
+            <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="outline_width_unit" value="MM"/>
+            <Option type="QString" name="scale_method" value="diameter"/>
+            <Option type="QString" name="size" value="3"/>
+            <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="size_unit" value="MM"/>
+            <Option type="QString" name="vertical_anchor_point" value="1"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
-              <Option type="QString" value="" name="name"/>
+              <Option type="QString" name="name" value=""/>
               <Option name="properties"/>
-              <Option type="QString" value="collection" name="type"/>
+              <Option type="QString" name="type" value="collection"/>
             </Option>
           </data_defined_properties>
         </layer>
       </symbol>
     </profileMarkerSymbol>
   </elevation>
-  <renderer-v2 symbollevels="0" forceraster="0" enableorderby="0" type="singleSymbol" referencescale="-1">
+  <renderer-v2 enableorderby="0" referencescale="-1" symbollevels="0" type="singleSymbol" forceraster="0">
     <symbols>
-      <symbol force_rhr="0" frame_rate="10" clip_to_extent="1" type="marker" alpha="1" is_animated="0" name="0">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" type="marker" name="0" is_animated="0" frame_rate="10">
         <data_defined_properties>
           <Option type="Map">
-            <Option type="QString" value="" name="name"/>
+            <Option type="QString" name="name" value=""/>
             <Option name="properties"/>
-            <Option type="QString" value="collection" name="type"/>
+            <Option type="QString" name="type" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleMarker" enabled="1" locked="0" id="{8184f397-0054-46f8-915b-1764a8a98946}" pass="0">
+        <layer id="{8184f397-0054-46f8-915b-1764a8a98946}" class="SimpleMarker" locked="0" pass="0" enabled="1">
           <Option type="Map">
-            <Option type="QString" value="0" name="angle"/>
-            <Option type="QString" value="square" name="cap_style"/>
-            <Option type="QString" value="72,123,182,255" name="color"/>
-            <Option type="QString" value="1" name="horizontal_anchor_point"/>
-            <Option type="QString" value="bevel" name="joinstyle"/>
-            <Option type="QString" value="diamond" name="name"/>
-            <Option type="QString" value="0,0" name="offset"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
-            <Option type="QString" value="MM" name="offset_unit"/>
-            <Option type="QString" value="50,87,128,255" name="outline_color"/>
-            <Option type="QString" value="solid" name="outline_style"/>
-            <Option type="QString" value="0.4" name="outline_width"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale"/>
-            <Option type="QString" value="MM" name="outline_width_unit"/>
-            <Option type="QString" value="diameter" name="scale_method"/>
-            <Option type="QString" value="4.4" name="size"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="size_map_unit_scale"/>
-            <Option type="QString" value="MM" name="size_unit"/>
-            <Option type="QString" value="1" name="vertical_anchor_point"/>
+            <Option type="QString" name="angle" value="0"/>
+            <Option type="QString" name="cap_style" value="square"/>
+            <Option type="QString" name="color" value="0,182,9,255"/>
+            <Option type="QString" name="horizontal_anchor_point" value="1"/>
+            <Option type="QString" name="joinstyle" value="bevel"/>
+            <Option type="QString" name="name" value="diamond"/>
+            <Option type="QString" name="offset" value="0,0"/>
+            <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="offset_unit" value="MM"/>
+            <Option type="QString" name="outline_color" value="50,87,128,255"/>
+            <Option type="QString" name="outline_style" value="solid"/>
+            <Option type="QString" name="outline_width" value="0.4"/>
+            <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="outline_width_unit" value="MM"/>
+            <Option type="QString" name="scale_method" value="diameter"/>
+            <Option type="QString" name="size" value="4.4"/>
+            <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="size_unit" value="MM"/>
+            <Option type="QString" name="vertical_anchor_point" value="1"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
-              <Option type="QString" value="" name="name"/>
+              <Option type="QString" name="name" value=""/>
               <Option type="Map" name="properties">
                 <Option type="Map" name="size">
-                  <Option type="bool" value="true" name="active"/>
-                  <Option type="QString" value="nb_batimen" name="field"/>
+                  <Option type="bool" name="active" value="true"/>
+                  <Option type="QString" name="field" value="nb_batimen"/>
                   <Option type="Map" name="transformer">
                     <Option type="Map" name="d">
-                      <Option type="double" value="0.57" name="exponent"/>
-                      <Option type="double" value="15" name="maxSize"/>
-                      <Option type="double" value="607" name="maxValue"/>
-                      <Option type="double" value="0" name="minSize"/>
-                      <Option type="double" value="0" name="minValue"/>
-                      <Option type="double" value="0" name="nullSize"/>
-                      <Option type="int" value="2" name="scaleType"/>
+                      <Option type="double" name="exponent" value="0.57"/>
+                      <Option type="double" name="maxSize" value="15"/>
+                      <Option type="double" name="maxValue" value="607"/>
+                      <Option type="double" name="minSize" value="0"/>
+                      <Option type="double" name="minValue" value="0"/>
+                      <Option type="double" name="nullSize" value="0"/>
+                      <Option type="int" name="scaleType" value="2"/>
                     </Option>
-                    <Option type="int" value="1" name="t"/>
+                    <Option type="int" name="t" value="1"/>
                   </Option>
-                  <Option type="int" value="2" name="type"/>
+                  <Option type="int" name="type" value="2"/>
                 </Option>
               </Option>
-              <Option type="QString" value="collection" name="type"/>
+              <Option type="QString" name="type" value="collection"/>
             </Option>
           </data_defined_properties>
         </layer>
@@ -210,41 +210,41 @@
   <selection mode="Default">
     <selectionColor invalid="1"/>
     <selectionSymbol>
-      <symbol force_rhr="0" frame_rate="10" clip_to_extent="1" type="marker" alpha="1" is_animated="0" name="">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" type="marker" name="" is_animated="0" frame_rate="10">
         <data_defined_properties>
           <Option type="Map">
-            <Option type="QString" value="" name="name"/>
+            <Option type="QString" name="name" value=""/>
             <Option name="properties"/>
-            <Option type="QString" value="collection" name="type"/>
+            <Option type="QString" name="type" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleMarker" enabled="1" locked="0" id="{7839aa4b-b722-4433-a695-ac9ba7dbee8b}" pass="0">
+        <layer id="{7839aa4b-b722-4433-a695-ac9ba7dbee8b}" class="SimpleMarker" locked="0" pass="0" enabled="1">
           <Option type="Map">
-            <Option type="QString" value="0" name="angle"/>
-            <Option type="QString" value="square" name="cap_style"/>
-            <Option type="QString" value="255,0,0,255" name="color"/>
-            <Option type="QString" value="1" name="horizontal_anchor_point"/>
-            <Option type="QString" value="bevel" name="joinstyle"/>
-            <Option type="QString" value="circle" name="name"/>
-            <Option type="QString" value="0,0" name="offset"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
-            <Option type="QString" value="MM" name="offset_unit"/>
-            <Option type="QString" value="35,35,35,255" name="outline_color"/>
-            <Option type="QString" value="solid" name="outline_style"/>
-            <Option type="QString" value="0" name="outline_width"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale"/>
-            <Option type="QString" value="MM" name="outline_width_unit"/>
-            <Option type="QString" value="diameter" name="scale_method"/>
-            <Option type="QString" value="2" name="size"/>
-            <Option type="QString" value="3x:0,0,0,0,0,0" name="size_map_unit_scale"/>
-            <Option type="QString" value="MM" name="size_unit"/>
-            <Option type="QString" value="1" name="vertical_anchor_point"/>
+            <Option type="QString" name="angle" value="0"/>
+            <Option type="QString" name="cap_style" value="square"/>
+            <Option type="QString" name="color" value="255,0,0,255"/>
+            <Option type="QString" name="horizontal_anchor_point" value="1"/>
+            <Option type="QString" name="joinstyle" value="bevel"/>
+            <Option type="QString" name="name" value="circle"/>
+            <Option type="QString" name="offset" value="0,0"/>
+            <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="offset_unit" value="MM"/>
+            <Option type="QString" name="outline_color" value="35,35,35,255"/>
+            <Option type="QString" name="outline_style" value="solid"/>
+            <Option type="QString" name="outline_width" value="0"/>
+            <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="outline_width_unit" value="MM"/>
+            <Option type="QString" name="scale_method" value="diameter"/>
+            <Option type="QString" name="size" value="2"/>
+            <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+            <Option type="QString" name="size_unit" value="MM"/>
+            <Option type="QString" name="vertical_anchor_point" value="1"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
-              <Option type="QString" value="" name="name"/>
+              <Option type="QString" name="name" value=""/>
               <Option name="properties"/>
-              <Option type="QString" value="collection" name="type"/>
+              <Option type="QString" name="type" value="collection"/>
             </Option>
           </data_defined_properties>
         </layer>
@@ -253,7 +253,21 @@
   </selection>
   <customproperties>
     <Option type="Map">
-      <Option type="int" value="0" name="embeddedWidgets/count"/>
+      <Option type="int" name="embeddedWidgets/count" value="0"/>
+      <Option type="bool" name="qgis2web/Interactive" value="true"/>
+      <Option type="bool" name="qgis2web/Visible" value="true"/>
+      <Option type="QString" name="qgis2web/popup/ID" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/INSEE_ARR" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/INSEE_CAN" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/INSEE_COM" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/INSEE_DEP" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/INSEE_REG" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/NOM" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/NOM_M" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/POPULATION" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/SIREN_EPCI" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/STATUT" value="no label"/>
+      <Option type="QString" name="qgis2web/popup/nb_batimen" value="no label"/>
       <Option name="variableNames"/>
       <Option name="variableValues"/>
     </Option>
@@ -261,53 +275,54 @@
   <blendMode>0</blendMode>
   <featureBlendMode>0</featureBlendMode>
   <layerOpacity>1</layerOpacity>
-  <SingleCategoryDiagramRenderer attributeLegend="1" diagramType="Histogram">
-    <DiagramCategory width="15" direction="0" diagramOrientation="Up" barWidth="5" spacing="5" rotationOffset="270" lineSizeType="MM" minScaleDenominator="0" penColor="#000000" showAxis="1" maxScaleDenominator="1e+08" enabled="0" minimumSize="0" backgroundColor="#ffffff" spacingUnit="MM" lineSizeScale="3x:0,0,0,0,0,0" scaleDependency="Area" sizeType="MM" spacingUnitScale="3x:0,0,0,0,0,0" opacity="1" penWidth="0" labelPlacementMethod="XHeight" scaleBasedVisibility="0" backgroundAlpha="255" sizeScale="3x:0,0,0,0,0,0" penAlpha="255" height="15">
-      <fontProperties bold="0" description="Ubuntu,10,-1,5,50,0,0,0,0,0" underline="0" italic="0" style="" strikethrough="0"/>
+  <SingleCategoryDiagramRenderer diagramType="Histogram" attributeLegend="1">
+    <DiagramCategory scaleBasedVisibility="0" backgroundColor="#ffffff" diagramOrientation="Up" maxScaleDenominator="1e+08" lineSizeScale="3x:0,0,0,0,0,0" penAlpha="255" penColor="#000000" rotationOffset="270" spacingUnit="MM" barWidth="5" minimumSize="0" opacity="1" sizeScale="3x:0,0,0,0,0,0" penWidth="0" backgroundAlpha="255" lineSizeType="MM" height="15" labelPlacementMethod="XHeight" scaleDependency="Area" spacing="5" enabled="0" showAxis="1" spacingUnitScale="3x:0,0,0,0,0,0" sizeType="MM" direction="0" minScaleDenominator="0" width="15">
+      <fontProperties italic="0" strikethrough="0" bold="0" underline="0" style="" description="Ubuntu,10,-1,5,50,0,0,0,0,0"/>
+      <attribute field="" colorOpacity="1" label="" color="#000000"/>
       <axisSymbol>
-        <symbol force_rhr="0" frame_rate="10" clip_to_extent="1" type="line" alpha="1" is_animated="0" name="">
+        <symbol alpha="1" clip_to_extent="1" force_rhr="0" type="line" name="" is_animated="0" frame_rate="10">
           <data_defined_properties>
             <Option type="Map">
-              <Option type="QString" value="" name="name"/>
+              <Option type="QString" name="name" value=""/>
               <Option name="properties"/>
-              <Option type="QString" value="collection" name="type"/>
+              <Option type="QString" name="type" value="collection"/>
             </Option>
           </data_defined_properties>
-          <layer class="SimpleLine" enabled="1" locked="0" id="{39600d24-b88c-48a1-8c95-ef63a4ffc062}" pass="0">
+          <layer id="{39600d24-b88c-48a1-8c95-ef63a4ffc062}" class="SimpleLine" locked="0" pass="0" enabled="1">
             <Option type="Map">
-              <Option type="QString" value="0" name="align_dash_pattern"/>
-              <Option type="QString" value="square" name="capstyle"/>
-              <Option type="QString" value="5;2" name="customdash"/>
-              <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
-              <Option type="QString" value="MM" name="customdash_unit"/>
-              <Option type="QString" value="0" name="dash_pattern_offset"/>
-              <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
-              <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
-              <Option type="QString" value="0" name="draw_inside_polygon"/>
-              <Option type="QString" value="bevel" name="joinstyle"/>
-              <Option type="QString" value="35,35,35,255" name="line_color"/>
-              <Option type="QString" value="solid" name="line_style"/>
-              <Option type="QString" value="0.26" name="line_width"/>
-              <Option type="QString" value="MM" name="line_width_unit"/>
-              <Option type="QString" value="0" name="offset"/>
-              <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
-              <Option type="QString" value="MM" name="offset_unit"/>
-              <Option type="QString" value="0" name="ring_filter"/>
-              <Option type="QString" value="0" name="trim_distance_end"/>
-              <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
-              <Option type="QString" value="MM" name="trim_distance_end_unit"/>
-              <Option type="QString" value="0" name="trim_distance_start"/>
-              <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
-              <Option type="QString" value="MM" name="trim_distance_start_unit"/>
-              <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
-              <Option type="QString" value="0" name="use_custom_dash"/>
-              <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+              <Option type="QString" name="align_dash_pattern" value="0"/>
+              <Option type="QString" name="capstyle" value="square"/>
+              <Option type="QString" name="customdash" value="5;2"/>
+              <Option type="QString" name="customdash_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+              <Option type="QString" name="customdash_unit" value="MM"/>
+              <Option type="QString" name="dash_pattern_offset" value="0"/>
+              <Option type="QString" name="dash_pattern_offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+              <Option type="QString" name="dash_pattern_offset_unit" value="MM"/>
+              <Option type="QString" name="draw_inside_polygon" value="0"/>
+              <Option type="QString" name="joinstyle" value="bevel"/>
+              <Option type="QString" name="line_color" value="35,35,35,255"/>
+              <Option type="QString" name="line_style" value="solid"/>
+              <Option type="QString" name="line_width" value="0.26"/>
+              <Option type="QString" name="line_width_unit" value="MM"/>
+              <Option type="QString" name="offset" value="0"/>
+              <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+              <Option type="QString" name="offset_unit" value="MM"/>
+              <Option type="QString" name="ring_filter" value="0"/>
+              <Option type="QString" name="trim_distance_end" value="0"/>
+              <Option type="QString" name="trim_distance_end_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+              <Option type="QString" name="trim_distance_end_unit" value="MM"/>
+              <Option type="QString" name="trim_distance_start" value="0"/>
+              <Option type="QString" name="trim_distance_start_map_unit_scale" value="3x:0,0,0,0,0,0"/>
+              <Option type="QString" name="trim_distance_start_unit" value="MM"/>
+              <Option type="QString" name="tweak_dash_pattern_on_corners" value="0"/>
+              <Option type="QString" name="use_custom_dash" value="0"/>
+              <Option type="QString" name="width_map_unit_scale" value="3x:0,0,0,0,0,0"/>
             </Option>
             <data_defined_properties>
               <Option type="Map">
-                <Option type="QString" value="" name="name"/>
+                <Option type="QString" name="name" value=""/>
                 <Option name="properties"/>
-                <Option type="QString" value="collection" name="type"/>
+                <Option type="QString" name="type" value="collection"/>
               </Option>
             </data_defined_properties>
           </layer>
@@ -315,16 +330,16 @@
       </axisSymbol>
     </DiagramCategory>
   </SingleCategoryDiagramRenderer>
-  <DiagramLayerSettings zIndex="0" priority="0" linePlacementFlags="18" placement="0" obstacle="0" dist="0" showAll="1">
+  <DiagramLayerSettings linePlacementFlags="18" obstacle="0" showAll="1" zIndex="0" dist="0" placement="0" priority="0">
     <properties>
       <Option type="Map">
-        <Option type="QString" value="" name="name"/>
+        <Option type="QString" name="name" value=""/>
         <Option name="properties"/>
-        <Option type="QString" value="collection" name="type"/>
+        <Option type="QString" name="type" value="collection"/>
       </Option>
     </properties>
   </DiagramLayerSettings>
-  <geometryOptions removeDuplicateNodes="0" geometryPrecision="0">
+  <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
     <activeChecks/>
     <checkConfiguration/>
   </geometryOptions>
@@ -417,18 +432,18 @@
     </field>
   </fieldConfiguration>
   <aliases>
-    <alias index="0" field="ID" name=""/>
-    <alias index="1" field="NOM" name=""/>
-    <alias index="2" field="NOM_M" name=""/>
-    <alias index="3" field="INSEE_COM" name=""/>
-    <alias index="4" field="STATUT" name=""/>
-    <alias index="5" field="POPULATION" name=""/>
-    <alias index="6" field="INSEE_CAN" name=""/>
-    <alias index="7" field="INSEE_ARR" name=""/>
-    <alias index="8" field="INSEE_DEP" name=""/>
-    <alias index="9" field="INSEE_REG" name=""/>
-    <alias index="10" field="SIREN_EPCI" name=""/>
-    <alias index="11" field="nb_batimen" name=""/>
+    <alias field="ID" index="0" name=""/>
+    <alias field="NOM" index="1" name=""/>
+    <alias field="NOM_M" index="2" name=""/>
+    <alias field="INSEE_COM" index="3" name=""/>
+    <alias field="STATUT" index="4" name=""/>
+    <alias field="POPULATION" index="5" name=""/>
+    <alias field="INSEE_CAN" index="6" name=""/>
+    <alias field="INSEE_ARR" index="7" name=""/>
+    <alias field="INSEE_DEP" index="8" name=""/>
+    <alias field="INSEE_REG" index="9" name=""/>
+    <alias field="SIREN_EPCI" index="10" name=""/>
+    <alias field="nb_batimen" index="11" name=""/>
   </aliases>
   <splitPolicies>
     <policy field="ID" policy="Duplicate"/>
@@ -459,52 +474,52 @@
     <default expression="" field="nb_batimen" applyOnUpdate="0"/>
   </defaults>
   <constraints>
-    <constraint field="ID" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="NOM" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="NOM_M" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="INSEE_COM" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="STATUT" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="POPULATION" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="INSEE_CAN" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="INSEE_ARR" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="INSEE_DEP" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="INSEE_REG" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="SIREN_EPCI" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
-    <constraint field="nb_batimen" exp_strength="0" constraints="0" unique_strength="0" notnull_strength="0"/>
+    <constraint constraints="0" field="ID" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="NOM" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="NOM_M" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="INSEE_COM" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="STATUT" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="POPULATION" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="INSEE_CAN" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="INSEE_ARR" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="INSEE_DEP" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="INSEE_REG" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="SIREN_EPCI" unique_strength="0" notnull_strength="0" exp_strength="0"/>
+    <constraint constraints="0" field="nb_batimen" unique_strength="0" notnull_strength="0" exp_strength="0"/>
   </constraints>
   <constraintExpressions>
-    <constraint exp="" desc="" field="ID"/>
-    <constraint exp="" desc="" field="NOM"/>
-    <constraint exp="" desc="" field="NOM_M"/>
-    <constraint exp="" desc="" field="INSEE_COM"/>
-    <constraint exp="" desc="" field="STATUT"/>
-    <constraint exp="" desc="" field="POPULATION"/>
-    <constraint exp="" desc="" field="INSEE_CAN"/>
-    <constraint exp="" desc="" field="INSEE_ARR"/>
-    <constraint exp="" desc="" field="INSEE_DEP"/>
-    <constraint exp="" desc="" field="INSEE_REG"/>
-    <constraint exp="" desc="" field="SIREN_EPCI"/>
-    <constraint exp="" desc="" field="nb_batimen"/>
+    <constraint desc="" field="ID" exp=""/>
+    <constraint desc="" field="NOM" exp=""/>
+    <constraint desc="" field="NOM_M" exp=""/>
+    <constraint desc="" field="INSEE_COM" exp=""/>
+    <constraint desc="" field="STATUT" exp=""/>
+    <constraint desc="" field="POPULATION" exp=""/>
+    <constraint desc="" field="INSEE_CAN" exp=""/>
+    <constraint desc="" field="INSEE_ARR" exp=""/>
+    <constraint desc="" field="INSEE_DEP" exp=""/>
+    <constraint desc="" field="INSEE_REG" exp=""/>
+    <constraint desc="" field="SIREN_EPCI" exp=""/>
+    <constraint desc="" field="nb_batimen" exp=""/>
   </constraintExpressions>
   <expressionfields/>
   <attributeactions>
     <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
   </attributeactions>
-  <attributetableconfig sortOrder="0" sortExpression="" actionWidgetStyle="dropDown">
+  <attributetableconfig actionWidgetStyle="dropDown" sortOrder="0" sortExpression="">
     <columns>
-      <column width="-1" hidden="0" type="field" name="ID"/>
-      <column width="-1" hidden="0" type="field" name="NOM"/>
-      <column width="-1" hidden="0" type="field" name="NOM_M"/>
-      <column width="-1" hidden="0" type="field" name="INSEE_COM"/>
-      <column width="-1" hidden="0" type="field" name="STATUT"/>
-      <column width="-1" hidden="0" type="field" name="POPULATION"/>
-      <column width="-1" hidden="0" type="field" name="INSEE_CAN"/>
-      <column width="-1" hidden="0" type="field" name="INSEE_ARR"/>
-      <column width="-1" hidden="0" type="field" name="INSEE_DEP"/>
-      <column width="-1" hidden="0" type="field" name="INSEE_REG"/>
-      <column width="-1" hidden="0" type="field" name="SIREN_EPCI"/>
-      <column width="-1" hidden="0" type="field" name="nb_batimen"/>
-      <column width="-1" hidden="1" type="actions"/>
+      <column hidden="0" type="field" name="ID" width="-1"/>
+      <column hidden="0" type="field" name="NOM" width="-1"/>
+      <column hidden="0" type="field" name="NOM_M" width="-1"/>
+      <column hidden="0" type="field" name="INSEE_COM" width="-1"/>
+      <column hidden="0" type="field" name="STATUT" width="-1"/>
+      <column hidden="0" type="field" name="POPULATION" width="-1"/>
+      <column hidden="0" type="field" name="INSEE_CAN" width="-1"/>
+      <column hidden="0" type="field" name="INSEE_ARR" width="-1"/>
+      <column hidden="0" type="field" name="INSEE_DEP" width="-1"/>
+      <column hidden="0" type="field" name="INSEE_REG" width="-1"/>
+      <column hidden="0" type="field" name="SIREN_EPCI" width="-1"/>
+      <column hidden="0" type="field" name="nb_batimen" width="-1"/>
+      <column hidden="1" type="actions" width="-1"/>
     </columns>
   </attributetableconfig>
   <conditionalstyles>
