@@ -1,0 +1,20 @@
+<html><head>
+<meta http-equiv="Content-Type" content="text/html;                     charset=utf-8" /></head><body>
+<p>Analyzed field: SURF_PARC</p>
+<p>Count: 13310</p>
+<p>Unique values: 979</p>
+<p>NULL (missing) values: 0</p>
+<p>Minimum value: 0.0</p>
+<p>Maximum value: 31.55</p>
+<p>Range: 31.55</p>
+<p>Sum: 27778.59</p>
+<p>Mean value: 2.0870465815176558</p>
+<p>Median value: 1.35</p>
+<p>Standard deviation: 2.3205241189029295</p>
+<p>Coefficient of Variation: 1.1118698257398232</p>
+<p>Minority (rarest occurring value): 3.75</p>
+<p>Majority (most frequently occurring value): 0.5</p>
+<p>First quartile: 0.6</p>
+<p>Third quartile: 2.75</p>
+<p>Interquartile Range (IQR): 2.15</p>
+</body></html>
