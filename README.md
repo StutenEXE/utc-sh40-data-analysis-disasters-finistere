@@ -23,7 +23,7 @@
 ```
 ## MCD 
 
-![MCD du Finistère](projet/mcd/MCDv3.1.png.png)
+![MCD du Finistère](projet/mcd/MCDv3.1.png)
 
 ## Couches crées
 
