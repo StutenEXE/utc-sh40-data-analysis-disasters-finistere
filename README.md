@@ -25,6 +25,10 @@
 
 ![MCD du Finistère](projet/mcd/MCDv3.1.png)
 
+## Poster 
+
+![Poster Cartographique QGIS](projet/poster.pdf)
+
 ## Couches crées
 
 * [batiments_a_risque_littoral_10ans](https://gitlab.utc.fr/bidauxal/sh40-finistere/-/tree/main/donnees-modifiees/batiments_a_risque_littoral_10ans)
