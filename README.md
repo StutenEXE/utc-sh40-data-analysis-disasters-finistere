@@ -27,7 +27,7 @@
 
 ## Poster 
 
-![Poster Cartographique QGIS](projet/poster.pdf)
+[Voir le PDF](projet/poster.pdf)
 
 ## Couches crées
 
