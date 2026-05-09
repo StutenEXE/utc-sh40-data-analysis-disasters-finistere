@@ -27,7 +27,7 @@
 
 ## Poster 
 
-[Voir le PDF](projet/poster.pdf)
+[Voir le PDF](https://github.com/StutenEXE/utc-sh40-data-analysis-disasters-finistere/blob/main/rendu_moodle/bidaux_alexandre_valakou_quentin_poster_SH40_A2024.pdf)
 
 ## Couches crées
 
